@@ -1,0 +1,49 @@
+# Sorrel
+
+> Demo project: Sorrel, a fictional skincare brand. Twelve fragrance-free products, a five-question routine builder, sets and free shipping from $50.
+
+## About
+
+Fictional skincare brand built as a portfolio demo. Not a real business.
+
+## Services and prices
+
+- Soft Gel Cleanser: Low-foam gel cleanser, 150 ml. — 18 USD
+- Niacinamide 5% + Zinc Serum: Light serum for midday shine, 30 ml. — 28 USD
+- Hydration Serum: Three weights of hyaluronic acid with B5, 30 ml. — 26 USD
+- Barrier Cream: Ceramide cream for dry skin, 50 ml. — 30 USD
+- Mineral SPF 50: Sheer zinc sunscreen, 50 ml. — 27 USD
+- Night Retinal 0.1%: Beginner-friendly retinal, 30 ml. — 38 USD
+- Starter Three set: Cleanser, hydration serum and gel moisturizer. — 64 USD
+- Routine builder: Free five-question quiz that builds a morning and evening routine. — 0 USD
+
+## Contact
+
+- Email: hello@sorrel.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/sorrel/): Sorrel: skincare in short routines
+- [About Sorrel | A short skincare range](https://souwerop-lab.github.io/sorrel/about.html)
+- [Checkout | Sorrel](https://souwerop-lab.github.io/sorrel/checkout.html)
+- [Contact | Sorrel](https://souwerop-lab.github.io/sorrel/contact.html)
+- [FAQ | Sorrel](https://souwerop-lab.github.io/sorrel/faq.html)
+- [Ingredient guide | Sorrel](https://souwerop-lab.github.io/sorrel/ingredients.html)
+- [Privacy | Sorrel](https://souwerop-lab.github.io/sorrel/privacy.html)
+- [Barrier Cream (50 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-barrier-cream.html)
+- [Body Lotion (250 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-body-lotion.html)
+- [Soft Gel Cleanser (150 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-gel-cleanser.html)
+- [Gel Moisturizer (50 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-gel-moisturizer.html)
+- [Hydration Serum (30 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-hydration.html)
+- [Milk Cleanser (150 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-milk-cleanser.html)
+- [Niacinamide 5% + Zinc Serum (30 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-niacinamide.html)
+- [Night Retinal 0.1% (30 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-retinal.html)
+- [Shower Oil (200 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-shower-oil.html)
+- [Mineral SPF 50 (50 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-spf.html)
+- [Smoothing Toner (120 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-toner.html)
+- [Vitamin C 10% Serum (30 ml) | Sorrel](https://souwerop-lab.github.io/sorrel/product-vitamin-c.html)
+- [Routine builder: find your skincare routine | Sorrel](https://souwerop-lab.github.io/sorrel/routine.html)
+- [Sets: routines at a lower price | Sorrel](https://souwerop-lab.github.io/sorrel/sets.html)
+- [Delivery and returns | Sorrel](https://souwerop-lab.github.io/sorrel/shipping.html)
+- [Shop all products | Sorrel](https://souwerop-lab.github.io/sorrel/shop.html)
+- [Terms | Sorrel](https://souwerop-lab.github.io/sorrel/terms.html)
